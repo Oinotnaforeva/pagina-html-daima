@@ -1,0 +1,39 @@
+ body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 0;
+            background-color: #19191b;
+            color: #ffffff;
+            width: 80%;
+            margin: 0 auto;
+        }
+        .container {
+            display: flex;  /* Dispone gli elementi in linea */
+            gap: 0;  /* Rimuove lo spazio tra le immagini */
+            align-items: stretch; /* Assicura che abbiano la stessa altezza */
+            max-width: 100%; /* Imposta una larghezza massima per il contenitore */
+            margin: 0px 0px 40px 0px; /* Centra il contenitore nella pagina */
+        }
+        .container img {
+            flex: 1;  /* Ogni immagine occupa lo stesso spazio */
+            object-fit: cover;  /* Evita distorsioni mantenendo il focus */
+            display: block;
+
+        }
+        p{
+            font-size:18px;
+        }
+        h1{
+            font-size:30px;
+            margin:60px;
+        }
+        h2{
+            font-size:24px;
+        }
+        .VENTITRE{
+            width: 100%;
+        }
+        .red{
+            width:100%;
+        }
+   
